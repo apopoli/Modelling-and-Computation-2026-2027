@@ -117,4 +117,4 @@ ylabel('$\frac{d \varphi}{d x}$','Interpreter','latex')
 % also interesting: to implement possibility of using non-uniform t -> t(x)
 % need to switch from t -> t(k) in for loops when assembling [K],{rhs}
 
-% recall: phi -> electrostatic potential, t -> rho/eps_0, dphi_dx = -E
+% recall: phi -> electrostatic potential, t -> -rho/eps_0, dphi_dx = -E
